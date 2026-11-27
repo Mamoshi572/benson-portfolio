@@ -53,6 +53,51 @@ export default function ProjectsPage() {
   }, []);
 
   const projects: Project[] = [
+   
+   {
+  title: "LIDMAS Auto Limited",
+  description:
+    "Trusted car dealership platform for Nairobi's Bunyala Rd — showcasing used & new cars, matatus (7L & 9L), financing calculator, trade-in estimator, test-drive booking, and a live showroom gallery.",
+  category: "Full Stack",
+  tech: ["HTML5", "CSS3", "JavaScript", "SEO Schema", "Netlify"],
+  status: "Live",
+  link: "https://lidmasauto.co.ke", // ← update to real URL
+  emoji: "🚗",
+  features: [
+    "Dynamic vehicle inventory with search & filters",
+    "Interactive financing calculator (KES)",
+    "Trade-in value estimator",
+    "Test-drive booking with WhatsApp integration",
+    "Matatu section (7L & 9L) — Sacco-ready",
+    "360° video hero + parallax showroom tour",
+    "Vehicle comparison & recently-viewed",
+    "JSON-LD AutoDealer schema for local SEO",
+  ],
+  github: "https://github.com/Mamoshi572/lidmas-auto", // 
+  problem:
+    "LIDMAS Auto had a growing inventory of quality cars and matatus but no digital presence. Kenyan buyers — especially Sacco operators and diaspora clients — were choosing dealerships based purely on word-of-mouth, and the business was losing leads to competitors with modern websites.",
+  solution:
+    "Built a fast, single-page dealership platform with a full vehicle catalogue (including 7L & 9L matatus), a transparent financing calculator with KES formatting, a trade-in estimator, and a WhatsApp-first booking flow — all optimized for mobile users on limited data. Structured JSON-LD AutoDealer schema and geo tags to rank for 'car dealer Nairobi' and 'matatu for sale Kenya'.",
+  results: [
+    "Live platform with 18+ vehicles and 4 matatus listed",
+    "5.0★ Google rating surfaced via structured review schema",
+    "Mobile-first: <2 MB initial load, video hidden on small screens",
+    "WhatsApp lead capture integrated on every vehicle card",
+    "Local SEO: AutoDealer schema, geo tags, Open Graph previews",
+  ],
+  timeline: "3 weeks",
+  challenges: [
+    "Balancing rich visuals (parallax, hero video) with mobile data limits",
+    "Building a financing calculator that reflects real Kenyan bank/SACCO rates",
+    "Designing a matatu section that speaks to Sacco buyers without alienating private car buyers",
+    "Ensuring NTSA/KRA compliance language without slowing the UI",
+    "Structuring JSON-LD schema so Google surfaces the 5★ rating in search",
+  ],
+  role: "Full Stack Developer & UI Designer",
+  color: "from-amber-500 via-teal-500 to-blue-500",
+  bgImage: "/images/projects/lidmas-bg.jpg",
+},
+   
     {
       title: "Tenda - Leadership Scorecard",
       description:
