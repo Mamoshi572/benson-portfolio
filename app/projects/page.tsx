@@ -53,7 +53,6 @@ export default function ProjectsPage() {
   }, []);
 
   const projects: Project[] = [
-   
    {
   title: "LIDMAS Auto Limited",
   description:
